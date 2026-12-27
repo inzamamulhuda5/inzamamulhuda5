@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="470" viewBox="0 0 1040 470" role="img" aria-labelledby="title desc">
+  <title id="title">Inzamam Ul Huda — Developer Identity Blueprint</title>
+  <desc id="desc">Blueprint-style profile banner with the original GitHub avatar, an animated orbital ring, developer identity, repository count, stars, and contributions.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#d7e3ee" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M120 0H0V120" fill="none" stroke="#b9ccdc" stroke-width="1.1"/>
+    </pattern>
+    <clipPath id="avatarClip"><circle cx="1120" cy="230" r="76"/></clipPath>
+    <linearGradient id="blueLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1360" height="470" fill="#f7fbff"/>
+  <rect width="1360" height="470" fill="url(#grid)"/>
+  <rect width="1360" height="470" fill="url(#majorGrid)" opacity=".55"/>
+  <rect x="13" y="13" width="1014" height="444" fill="none" stroke="#102a43" stroke-width="2"/>
+  <rect x="25" y="25" width="990" height="420" fill="none" stroke="#5f7890" stroke-width=".8"/>
+  <path d="M25 70H1015M25 365H1015" stroke="#102a43" stroke-width="1.2"/>
+  <!-- registration marks -->
+  <g stroke="#102a43" fill="none" stroke-width="1.4">
+    <path d="M30 43h34M47 26v34M966 43h34M983 26v34M30 427h34M47 410v34M966 427h34M983 410v34"/>
+    <circle cx="47" cy="43" r="8"/><circle cx="983" cy="43" r="8"/><circle cx="47" cy="427" r="8"/><circle cx="983" cy="427" r="8"/>
+  </g>
+  <g font-family="monospace" fill="#526b83">
+    <text x="77" y="51" font-size="13" letter-spacing="2">DWG NO. GH-INZAMAMULHUDA5 · REV 2026 · SCALE 1:1</text>
+    <rect x="720" y="39" width="9" height="9" fill="#0f766e"/>
+    <text x="741" y="51" font-size="13" fill="#102a43">github.com/inzamamulhuda5</text>
+  </g>
+  <g font-family="monospace" fill="#1e5aa8" font-size="13" letter-spacing="2.4">
+    <text x="75" y="118">SPECIFICATION // DEVELOPER IDENTITY</text>
+  </g>
+  <path d="M75 137H885" stroke="#9fb4c6" stroke-width="1" stroke-dasharray="4 6"/>
+  <text x="75" y="210" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800" fill="#102a43" letter-spacing="-1.6">INZAMAMULHUDA5</text>
+  <text x="77" y="249" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#31516f">Software Engineering · AI Engineering · Problem Solver</text>
+  <path d="M75 279H875L895 299L875 335H75Z" fill="#ffffff" stroke="#102a43" stroke-width="1.8"/>
+  <text x="98" y="315" font-family="monospace" font-size="15" font-weight="700" fill="#1e5aa8">BUILDING PRODUCTS &amp; SOLVING PROBLEMS</text>
+  <text x="75" y="350" font-family="monospace" font-size="11" fill="#6b8298" letter-spacing="1.4">DESIGN → BUILD → TEST → IMPROVE</text>
+  <!-- profile image is loaded directly by the README, not filtered in this SVG -->
+  <g>
+    <rect x="735" y="125" width="245" height="205" fill="#eef5fb" stroke="#9fb4c6" stroke-width="1" stroke-dasharray="4 5"/>
+    <circle cx="857" cy="225" r="71" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="3 7"/>
+    <circle cx="857" cy="225" r="54" fill="none" stroke="#9fb4c6" stroke-width="1.2"/>
+    <g>
+      <path d="M857 171A54 54 0 0 1 911 225" fill="none" stroke="url(#blueLine)" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="911" cy="225" r="4.5" fill="#1d4ed8">
+        <animate attributeName="r" values="3.5;6;3.5" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <animateTransform attributeName="transform" type="rotate" from="0 857 225" to="360 857 225" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <text x="857" y="222" font-family="monospace" font-size="11" fill="#1e5aa8" text-anchor="middle">PROFILE</text>
+    <text x="857" y="240" font-family="monospace" font-size="11" fill="#1e5aa8" text-anchor="middle">IDENTITY</text>
+    <text x="857" y="309" font-family="monospace" font-size="10" fill="#617b93" text-anchor="middle" letter-spacing="1">ORBITAL SYSTEM // 360°</text>
+  </g>
+  <g font-family="monospace" fill="#617b93" font-size="11">
+    <text x="744" y="111">FIG 1.0 · AVATAR MODULE</text>
+  </g>
+  <!-- stat strip -->
+  <path d="M25 365H1015" stroke="#102a43" stroke-width="1.2"/>
+  <path d="M272 365V445M519 365V445M766 365V445" stroke="#71899e" stroke-width="1"/>
+  <g font-family="monospace">
+    <text x="48" y="394" fill="#617b93" font-size="11" letter-spacing="1">AUTHOR / HANDLE</text>
+    <text x="48" y="424" fill="#102a43" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">INZAMAM UL HUDA</text>
+    <text x="294" y="394" fill="#617b93" font-size="11" letter-spacing="1">PUBLIC REPOSITORIES</text>
+    <text x="294" y="424" fill="#1e5aa8" font-size="20" font-weight="700">5 <tspan fill="#102a43" font-size="14">REPOS</tspan></text>
+    <text x="541" y="394" fill="#617b93" font-size="11" letter-spacing="1">STARS &amp; FOLLOWERS</text>
+    <text x="541" y="424" fill="#0f766e" font-size="20" font-weight="700">★ 10 <tspan fill="#71899e">· 0</tspan></text>
+    <text x="788" y="394" fill="#617b93" font-size="11" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
+    <text x="788" y="424" fill="#1e5aa8" font-size="20" font-weight="700">48 <tspan fill="#71899e" font-size="12">LAST 12 MONTHS</tspan></text>
+  </g>
+</svg>
